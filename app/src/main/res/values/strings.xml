@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">BusinessCard</string>
+    <string name="full_name">Darel Effi</string>
+    <string name="title">Développeur Android</string>
+    <string name="phone">+225 07 89 35 04 43</string>
+    <string name="email">darel@example.com</string>
+    <string name="website">wilyz.ci</string>
+    <string name="cd_phone">Téléphone</string>
+    <string name="cd_email">Email</string>
+    <string name="cd_website">Site web</string>
+    <string name="cd_profile">Photo de profil</string>
+</resources>
